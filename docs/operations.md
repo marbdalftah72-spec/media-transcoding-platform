@@ -1,0 +1,1 @@
+# Operations\n\nRun CLI demo, persist with JsonRepository/SqliteRepository, monitor health(), export reports as JSON/CSV/Markdown, retry with scheduler backoff.\n

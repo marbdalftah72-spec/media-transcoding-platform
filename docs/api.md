@@ -1,0 +1,1 @@
+# API\n\n`TranscodingAPI`: profiles(), formats(), codecs(), plan(), submit(), get_job(), list_jobs(), cancel(), run_job(), run_next(), run_all(), report(fmt), health(). Errors: ValidationError, NotFoundError, JobStateError, UnsupportedFormatError.\n

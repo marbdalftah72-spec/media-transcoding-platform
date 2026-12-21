@@ -1,0 +1,1 @@
+# Profiles\n\nuhd2160, fhd1080, hd720, sd480, mobile360, webm720, av1_1080, audio_mp3, audio_aac, podcast, lossless_flac, thumbnail, poster, preview_gif. Register custom profiles via ProfileRegistry.\n

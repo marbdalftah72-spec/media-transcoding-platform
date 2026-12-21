@@ -1,0 +1,1 @@
+# Architecture\n\nSubsystems: registry (formats/codecs/profiles), validation, estimator, pipeline planner, transcoder, priority queue, scheduler, storage (memory/JSON/SQLite), reporting, metrics, API facade, CLI. Jobs flow submit → validate → queue → run → verify → report.\n
